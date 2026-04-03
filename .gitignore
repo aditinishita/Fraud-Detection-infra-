@@ -1,0 +1,89 @@
+# --- Byte-compiled / optimized / DLL files ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Distribution / packaging ---
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Environments ---
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Unit test / coverage reports ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# --- Project Specific Data ---
+# Local database and graph storage
+warm_db/
+rocksdb_data/
+faiss_index/
+data/
+/data/
+
+# Triton models and checkpoints
+models/*/*/
+!models/README.md
+checkpoints/
+
+# Logs and Metrics
+logs/
+*.log
+prometheus_data/
+
+# Docker State
+/kafka-data/
+/zk-data/
+/redis-data/
+dump.rdb
+
+# --- Miscellaneous ---
+.ipynb_checkpoints
+.mypy_cache/
+.pytype/
+.dmypy.json
+dmypy.json
+.pyre/
